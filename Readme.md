@@ -1,6 +1,6 @@
 <div align="center">
 
-# github-workflow 🚀
+# easy-workflow 🚀
 
 **Browse your GitHub repositories, branches, pull requests, and CI/CD statuses right from your terminal.**
 
@@ -17,9 +17,9 @@
 
 ---
 
-## Why github-workflow?
+## Why easy-workflow?
 
-Switching between your terminal, browser, and GitHub just to check a pull request or CI run can interrupt your flow. **github-workflow** is a fast, asynchronous terminal UI that brings your GitHub activity into one place without leaving the command line.
+Switching between your terminal, browser, and GitHub just to check a pull request or CI run can interrupt your flow. **easy-workflow** is a fast, asynchronous terminal UI that brings your GitHub activity into one place without leaving the command line.
 
 ## Features
 
@@ -70,7 +70,7 @@ If you don't have Rust installed and just want to test the binary directly:
 2. Make the binary executable (Linux/macOS):
 
    ```bash
-   chmod +x github-workflow-linux
+   chmod +x easy-workflow-linux
    ```
 
 3. Set your GitHub token:
@@ -82,7 +82,7 @@ If you don't have Rust installed and just want to test the binary directly:
 4. Run the app:
 
    ```bash
-   ./github-workflow-linux
+   ./easy-workflow-linux
    ```
 
 ## Keyboard shortcuts

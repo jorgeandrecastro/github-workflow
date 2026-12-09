@@ -1,7 +1,13 @@
 [package]
-name = "github-workflow"
+name = "easy-workflow"
 version = "0.1.0"
 edition = "2024"
+description = "Terminal dashboard to browse GitHub repositories, branches, pull requests, and CI/CD statuses"
+license = "MIT"
+repository = "https://github.com/jorgeandrecastro/github-workflow"
+readme = "Readme.md"
+keywords = ["github", "tui", "cli", "workflow", "terminal"]
+categories = ["command-line-utilities", "development-tools"]
 
 [dependencies]
 git2 = "0.21"
