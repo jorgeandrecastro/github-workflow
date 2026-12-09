@@ -37,10 +37,22 @@ Switching between your terminal, browser, and GitHub just to check a pull reques
 
 ### Prerequisites
 
-- [Rust toolchain](https://www.rust-lang.org/tools/install)
 - A GitHub Personal Access Token (PAT) with required repository read access
 
-### Install and run
+### Install from crates.io (recommended)
+
+```bash
+cargo install easy-workflow
+```
+
+Then run:
+
+```bash
+export GITHUB_TOKEN="your_personal_access_token_here"
+easy-workflow
+```
+
+### Build from source
 
 1. Clone the repository:
 
@@ -49,15 +61,10 @@ Switching between your terminal, browser, and GitHub just to check a pull reques
    cd github-workflow
    ```
 
-2. Set your GitHub token:
+2. Set your GitHub token and launch:
 
    ```bash
    export GITHUB_TOKEN="your_personal_access_token_here"
-   ```
-
-3. Build and launch the app:
-
-   ```bash
    cargo run --release
    ```
 

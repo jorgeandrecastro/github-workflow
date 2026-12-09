@@ -100,8 +100,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 )
                 .split(f.area());
 
-            // Header v0.2
-            let header = Paragraph::new(" 🚀 easy-workflow v0.2 — Dashboard ")
+            // Header
+            let header = Paragraph::new(" 🚀 easy-workflow v0.4 — Dashboard ")
                 .style(Style::default().fg(Theme::PRIMARY).add_modifier(Modifier::BOLD))
                 .block(Theme::block("Dashboard"));
             f.render_widget(header, chunks[0]);
