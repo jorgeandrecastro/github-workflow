@@ -72,7 +72,7 @@ easy-workflow
 
 If you don't have Rust installed and just want to test the binary directly:
 
-1. Go to the [Releases page](https://github.com/jorgeandrecastro/github-workflow/releases) and download the binary for your operating system (`linux`, `macos`, or `windows`).
+1. Go to the [Releases page](https://github.com/jorgeandrecastro/github-workflow/releases) and download the binary for your operating system (`easy-workflow-linux`, `easy-workflow-macos`, or `easy-workflow-windows.exe`).
 
 2. Make the binary executable (Linux/macOS):
 
